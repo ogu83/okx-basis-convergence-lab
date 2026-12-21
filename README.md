@@ -16,6 +16,8 @@ Both the premium and the cash flows matter. The premium divides the price gap by
 
 ## Reproduce locally
 
+The [pump lab](https://github.com/ogu83/okx-pump-detector-lab/tree/7f2056de32d943e3c81840b70fcdb4bc11b4a2e8) documents the snapshot build. The market files are excluded from Git. A fresh download can differ from the study archive. The loader checks the manifest and file hashes before scoring.
+
 Use the sibling pump lab's pinned `data/snapshots/stage-0-dev-v2` and Python 3.11.9 environment with NumPy 2.4.6, pandas 3.1.2, PyArrow 26.0.1 and pytest 9.2.0. Run from this repo in PowerShell. The output directory must be fresh.
 
 ```powershell
